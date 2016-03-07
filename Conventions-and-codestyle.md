@@ -1,10 +1,13 @@
 - Every document in the db should have a `createdAt` field 
 
 - Use details in the commit message if needed, don't overuse the commit message itself 
-  if on terminal you can run 
-    $ git commit -m "message" -m "details"
+  if on terminal you can run    
+  ```bash
+  $ git commit -m "message" -m "details"
+  ```
 
 - At **Least** one line should be preserved between different code blocks ( methods, functions, conditionals, .. )    
+
 ##### Do :
 ```js
 Template.questionDetailed.onRendered(function() {
