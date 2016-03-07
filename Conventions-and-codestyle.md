@@ -55,6 +55,6 @@ Template.questionDetailed.helpers({
 
 - Javascript string literals are wrapped into '**single quotes**'
 
-- 2 space indentation is used for JS, HTML and SCSS
+- **2 space indentation** is used for JS, HTML and SCSS
 
 - Use [meteor style-guide recommendation](https://github.com/meteor/meteor/wiki/Meteor-Style-Guide#braces-are-optional-around-single-statement-blocks) for block braces
