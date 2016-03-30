@@ -1,4 +1,3 @@
-# Deployment :
 This section includes two main sub-sections, one is for deploying the app on a new **Ubuntu** machine _deploying from scratch_, and the other one is for deploying a new release on production
 
 As indicated above, this guide assumes that your server runs **Ubuntu 14.04**, you can modify the steps to match your distro .
