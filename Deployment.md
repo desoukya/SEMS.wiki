@@ -85,6 +85,7 @@ Bundling the app using `meteor build` and running as a node app
   - Rename the downloaded link to a tarball and unpack it    
     ```
     $ mv downloaded-file-name something.tar.gz
+
     $ tar -xzvf something.tar.gz
     ```
 
