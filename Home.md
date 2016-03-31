@@ -1,2 +1,3 @@
 - [Conventions and code-style](https://github.com/desoukya/SEMS/wiki/Conventions-and-codestyle)
+- [Database backup and restore](https://github.com/desoukya/SEMS/wiki/Database-backup-and-restore)
 - [Deployment](https://github.com/desoukya/SEMS/wiki/Deployment)
