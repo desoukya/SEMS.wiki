@@ -3,7 +3,7 @@ Database backups and restores are handled through a simple bash script, you can 
 The current script supports **only one** database dump and restore, modify it if needed to dump multiple databases at once
 
 After copying the script template you will need to modify the following :
-- REMOTE : The default remote that the script would connect to (e.g. root@123.456.78.90)
+- `REMOTE` : The default remote that the script would connect to (e.g. root@123.456.78.90)
 - `DUMP_NAME` : Replace with the dump name (e.g. ``` dump_`date "+%F_%R"` ```)
 - `DATABASE_NAME` : Your database name, a sub-directory inside your dump directory (e.g. sems)
 
